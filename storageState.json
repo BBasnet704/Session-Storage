@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://www.passthenote.com",
+      "localStorage": [
+        {
+          "name": "ptn_session_id",
+          "value": "session-2c58e30c-2162-4d42-9634-c04cfcdb07d1"
+        }
+      ]
+    }
+  ]
+}
